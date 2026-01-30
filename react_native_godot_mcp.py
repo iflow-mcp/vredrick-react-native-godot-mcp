@@ -1710,6 +1710,9 @@ async def get_file_from_repo(
 
 # === Main Entry Point ===
 
-if __name__ == "__main__":
-    # Run the MCP server
+def main():
+    """Main entry point for the MCP server"""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
